@@ -1,0 +1,34 @@
+{
+ "quarter": {
+  "q": 40,
+  "startEpoch": "4221454",
+  "endEpoch": "4224333",
+  "completed": true
+ },
+ "volumeAttoUsd": "822985172659479805",
+ "volumeUsd": 0.82,
+ "filVolumeAttoUsd": "822985172659479805",
+ "filVolumeUsd": 0.82,
+ "stablecoinVolumeAttoUsd": "0",
+ "stablecoinVolumeUsd": 0,
+ "pricingPeriods": [
+  {
+   "auctionTransactionHash": "0x62c81044eed3bd9e81146bf907538dc675de62e95257e86dcf1d39d2a835cc99",
+   "startEpoch": "4109134",
+   "startTxPosition": 0,
+   "startCallIndex": 0,
+   "endEpoch": "4222903",
+   "endTxPosition": 35,
+   "endCallIndex": 0,
+   "lotAttoUsd": "1322898263958426040",
+   "lotUsd": 1.32,
+   "claimAttoFil": "1607438758202016111",
+   "claimFil": 1.6,
+   "impliedRate": 0.8229851726594798,
+   "volumeAttoFil": "1000000000000000000",
+   "volumeFil": 1,
+   "volumeAttoUsd": "822985172659479805",
+   "volumeUsd": 0.82
+  }
+ ]
+}

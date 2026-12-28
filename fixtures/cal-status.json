@@ -1,0 +1,38 @@
+{
+ "version": "2.2.4",
+ "chainId": 314159,
+ "indexedUpTo": "4357101",
+ "isRunning": false,
+ "contracts": [
+  {
+   "type": "SRA",
+   "address": "0x0339f205314c8210af7cb075d1a96d012e7896a9",
+   "indexedUpTo": "4357102"
+  },
+  {
+   "type": "SWA",
+   "address": "0x66c11a9f6dfec3c1557958cf9f575a023eb01421",
+   "indexedUpTo": "4357102"
+  },
+  {
+   "type": "FilecoinPayV1",
+   "address": "0x09a0fdc2723fad1a7b8e3e00ee5df73841df55a0",
+   "indexedUpTo": "4357102"
+  },
+  {
+   "type": "ERC20",
+   "address": "0xb3042734b608a1b16e9e86b374a3f3e389b4cdf0",
+   "indexedUpTo": "4357103"
+  },
+  {
+   "type": "ERC20",
+   "address": "0xc17fff980561e9588497827656042ec8dfc23376",
+   "indexedUpTo": "4357101"
+  },
+  {
+   "type": "ERC20",
+   "address": "0xcabab4e06a411c374d7bcfc8df0f84d87f5c0d13",
+   "indexedUpTo": "4357103"
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "data": [
+  {
+   "filecoinPayContract": "0x09a0fdc2723fad1a7b8e3e00ee5df73841df55a0",
+   "epoch": "4213948",
+   "logIndex": 58,
+   "transactionHash": "0x30a00593fbb6a9a7c2d28bc757508185751fef521335ba476a18c12f65d109a5",
+   "railId": "54884",
+   "payer": "0x34cf1e22b8ae0b5ea0afdd4d0a7f120a235b67ce",
+   "payee": "0x5164c73a1a2db52bebf62f0b126b52eaec69f657",
+   "operator": "0x5164c73a1a2db52bebf62f0b126b52eaec69f657",
+   "tokenAddress": "0x0000000000000000000000000000000000000000",
+   "tokenDecimals": 18,
+   "tokenSymbol": "tFIL",
+   "totalAmountBaseUnits": "1000000000000000000",
+   "totalAmount": 1,
+   "netPayeeAmountBaseUnits": "995000000000000000",
+   "netPayeeAmount": 0.995,
+   "networkFeeBaseUnits": "5000000000000000",
+   "networkFee": 0.005,
+   "operatorComissionBaseUnits": "0",
+   "operatorComission": 0,
+   "serviceOrchestrator": "0x22b1a2668fbfcb38aad33e2d1e0b157216a22421",
+   "filecoinPayContractWhitelisted": true,
+   "tokenWhitelisted": true,
+   "quarter": {
+    "q": 37,
+    "startEpoch": "4212814",
+    "endEpoch": "4215693",
+    "completed": true
+   },
+   "pricingPeriod": {
+    "auctionTransactionHash": "0x62c81044eed3bd9e81146bf907538dc675de62e95257e86dcf1d39d2a835cc99",
+    "startEpoch": "4109134",
+    "startTxPosition": 0,
+    "startCallIndex": 0,
+    "endEpoch": "4222903",
+    "endTxPosition": 35,
+    "endCallIndex": 0,
+    "lotAttoUsd": "1322898263958426040",
+    "lotUsd": 1.32,
+    "claimAttoFil": "1607438758202016111",
+    "claimFil": 1.607438758202016,
+    "impliedRate": 0.8229851726594798
+   }
+  }
+ ],
+ "pagination": {
+  "page": 1,
+  "pagesCount": "1",
+  "totalCount": "1"
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "quarter": {
+  "q": 37,
+  "startEpoch": "4212814",
+  "endEpoch": "4215693",
+  "completed": true
+ },
+ "volumeAttoUsd": "2018000000000000000000",
+ "volumeUsd": 2018,
+ "filVolumeAttoUsd": "0",
+ "filVolumeUsd": 0,
+ "stablecoinVolumeAttoUsd": "2018000000000000000000",
+ "stablecoinVolumeUsd": 2018,
+ "pricingPeriods": []
+}

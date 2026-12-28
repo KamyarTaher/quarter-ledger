@@ -1,0 +1,16 @@
+[
+ {
+  "id": "0x97a90f5696be5e3c8d3752c92adac287c2b4484e",
+  "admissionPeriods": [
+   {
+    "wallet": "0x97a90f5696be5e3c8d3752c92adac287c2b4484e",
+    "admissionEpoch": "6393228",
+    "admissionLogIndex": 25,
+    "admissionTxHash": "0x0f9621c112e5790b659eee5551b5380bdbb5624ba1a98491b66d20c797b75a46",
+    "removalEpoch": null,
+    "removalLogIndex": null,
+    "removalTxHash": null
+   }
+  ]
+ }
+]

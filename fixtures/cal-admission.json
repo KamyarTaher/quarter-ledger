@@ -1,0 +1,81 @@
+[
+ {
+  "id": "0x151f6f8d9a9dae49c4746bbb63670bb9eb3cf1b7",
+  "admissionPeriods": [
+   {
+    "wallet": "0x151f6f8d9a9dae49c4746bbb63670bb9eb3cf1b7",
+    "admissionEpoch": "4120996",
+    "admissionLogIndex": 114,
+    "admissionTxHash": "0xdbf4ad61e372ae438af123719b552dc76399499987e96aca18962c1a68e5340d",
+    "removalEpoch": "4130065",
+    "removalLogIndex": 42,
+    "removalTxHash": "0x44ede71525d1c1faf60161786cb0127204ea2c1f9697d5156dcdf79e977a75bf"
+   },
+   {
+    "wallet": "0xe6fcf86395460c0f19a318ef5cd1cf3d8ab0d0fa",
+    "admissionEpoch": "4130215",
+    "admissionLogIndex": 2,
+    "admissionTxHash": "0x902a42d717a1f166d06dc426e3d29b85094969d8011e93d94f03d853adb78cfe",
+    "removalEpoch": "4138812",
+    "removalLogIndex": 27,
+    "removalTxHash": "0xb3fb16a6f4acd18b4c4a5f53ab0cad66e32206d0bd8bec65c3ac9cb0eaee01ee"
+   }
+  ]
+ },
+ {
+  "id": "0x97a90f5696be5e3c8d3752c92adac287c2b4484e",
+  "admissionPeriods": [
+   {
+    "wallet": "0x97a90f5696be5e3c8d3752c92adac287c2b4484e",
+    "admissionEpoch": "4092524",
+    "admissionLogIndex": 4,
+    "admissionTxHash": "0x20ed9f5bba6f94c507861c38680fb331f5ad04efb96b92b6dea7a5dcdd580072",
+    "removalEpoch": "4138808",
+    "removalLogIndex": 67,
+    "removalTxHash": "0x2fb733418ea6522307760bbd24a42a648f14599d169c2250770b317ce690712b"
+   }
+  ]
+ },
+ {
+  "id": "0xff0000000000000000000000000000000000005a",
+  "admissionPeriods": [
+   {
+    "wallet": "0xff0000000000000000000000000000000000005a",
+    "admissionEpoch": "4138820",
+    "admissionLogIndex": 2,
+    "admissionTxHash": "0xbdb2601de4b252bc0892cf53c11d6eebb41830c42c864f2fd5e9c0aead6c2796",
+    "removalEpoch": null,
+    "removalLogIndex": null,
+    "removalTxHash": null
+   }
+  ]
+ },
+ {
+  "id": "0x72ad7c4d27fc9c2bdf8fde34ddd9bcbe34648af3",
+  "admissionPeriods": [
+   {
+    "wallet": "0x72ad7c4d27fc9c2bdf8fde34ddd9bcbe34648af3",
+    "admissionEpoch": "4138825",
+    "admissionLogIndex": 89,
+    "admissionTxHash": "0x192ba67b3cce001a3ac1d84644fa0ac951824e655fc6593a6f7465e64e4515fa",
+    "removalEpoch": null,
+    "removalLogIndex": null,
+    "removalTxHash": null
+   }
+  ]
+ },
+ {
+  "id": "0x22b1a2668fbfcb38aad33e2d1e0b157216a22421",
+  "admissionPeriods": [
+   {
+    "wallet": "0x22b1a2668fbfcb38aad33e2d1e0b157216a22421",
+    "admissionEpoch": "4196555",
+    "admissionLogIndex": 38,
+    "admissionTxHash": "0x35eb51da7c26751b44522ceb0df3dce904c2a3755be4c0133d06cdcaccf201fd",
+    "removalEpoch": null,
+    "removalLogIndex": null,
+    "removalTxHash": null
+   }
+  ]
+ }
+]

@@ -1,0 +1,158 @@
+{
+  "capture": "2026-12-27 UTC",
+  "files": {
+    "main-status.json": {
+      "sha256": "2fb5c516a13169097071f53c5fe8bf03874000f8251bf2a3abf42733dcd82c4e",
+      "bytes": 697,
+      "source": "https://fpvindexer.fidl.tech/status"
+    },
+    "main-admission.json": {
+      "sha256": "89c915d89cfbc1a7092d7b9ef072cb5aaa22a856cfb6ebe927969f82c796bd47",
+      "bytes": 398,
+      "source": "https://fpvindexer.fidl.tech/service-orchestrators"
+    },
+    "main-q1-parameters.json": {
+      "sha256": "b6e8cf10c8c8876a66228342ebe6743eb90c109105a375898b527ecef76c1600",
+      "bytes": 675,
+      "source": "https://fpvindexer.fidl.tech/quarters/1/parameters"
+    },
+    "main-q1-postings.json": {
+      "sha256": "97dd3f8af48937a3243f39b7b6b6dcee58c3896a0060d758dc65aa37a280399a",
+      "bytes": 74,
+      "source": "https://fpvindexer.fidl.tech/quarters/1/postings"
+    },
+    "main-q1-volume.json": {
+      "sha256": "2b8f37df7cba15d01bb5be06821443af4cb6ab69614b4dfc23b0eaa2528713db",
+      "bytes": 1336,
+      "source": "https://fpvindexer.fidl.tech/volume/1"
+    },
+    "main-q1-page1.json": {
+      "sha256": "b6340fc7bcf5e40d0a800ae8962457b7ba087c22874d948fc413cebef2aaaf96",
+      "bytes": 107207,
+      "source": "https://fpvindexer.fidl.tech/payments?limit=100&page=1&countsTowardsVolume=true&fromEpoch=6470280&toEpoch=6670215"
+    },
+    "main-q1-page2.json": {
+      "sha256": "7e142137ea13de4506df40d3a4cb825f365341e006a60de6c2f49e45febb1df6",
+      "bytes": 106013,
+      "source": "https://fpvindexer.fidl.tech/payments?limit=100&page=2&countsTowardsVolume=true&fromEpoch=6470280&toEpoch=6670215"
+    },
+    "main-q1-page3.json": {
+      "sha256": "4e5e04ec6d7f18a3d0192b9b37115585f4c6d50d8d847373806689a95fee6b8f",
+      "bytes": 107623,
+      "source": "https://fpvindexer.fidl.tech/payments?limit=100&page=3&countsTowardsVolume=true&fromEpoch=6470280&toEpoch=6670215"
+    },
+    "main-q1-page4.json": {
+      "sha256": "c0fcb5198f393fa2a961383579b3b8f003f7326e2cbc6eb0db17cebb5cb39928",
+      "bytes": 107277,
+      "source": "https://fpvindexer.fidl.tech/payments?limit=100&page=4&countsTowardsVolume=true&fromEpoch=6470280&toEpoch=6670215"
+    },
+    "main-q1-page5.json": {
+      "sha256": "68b62bb80e2deefea7dec8849568e1767ead005429527d60a92e86513abfccf4",
+      "bytes": 107488,
+      "source": "https://fpvindexer.fidl.tech/payments?limit=100&page=5&countsTowardsVolume=true&fromEpoch=6470280&toEpoch=6670215"
+    },
+    "main-q1-page6.json": {
+      "sha256": "c687a33347ddcd7b8fe796d52cd7ba54ec6593f45c6a3446fa17a4384b95be06",
+      "bytes": 105226,
+      "source": "https://fpvindexer.fidl.tech/payments?limit=100&page=6&countsTowardsVolume=true&fromEpoch=6470280&toEpoch=6670215"
+    },
+    "main-rpc.json": {
+      "sha256": "df1d02b6407ad8d1e57b0ad097a45742e33790820b93262a97a90d73a6dee47c",
+      "bytes": 546572,
+      "source": {
+        "node": "https://filfox.info/rpc/v1",
+        "eth_getLogs": "Inclusive windows in the file. SRA all topics. Filecoin Pay topics [topics, railFilter].",
+        "eth_call": "getRail(2570) at 6470280 if openingRail supplied. bindingOf(payer,operator) at 6470280 and 6670215. ERC20 decimals() at 6670215.",
+        "eth_getBlockByNumber": [
+          "0x65c787",
+          false
+        ],
+        "other": "eth_chainId and block header projection."
+      }
+    },
+    "cal-status.json": {
+      "sha256": "b54958ce522534975c75cef2708bb6d85c6b0eda4a2c6a287472b2741d7077da",
+      "bytes": 817,
+      "source": "https://calibration.fpvindexer.fidl.tech/status"
+    },
+    "cal-admission.json": {
+      "sha256": "b630d2932b146257f354020904c4a0f10ac8138bf033e5e73c4bd05e4c13d46d",
+      "bytes": 2484,
+      "source": "https://calibration.fpvindexer.fidl.tech/service-orchestrators"
+    },
+    "cal-q31-parameters.json": {
+      "sha256": "3d7923cc1610124956479a55e375392cf93c2a8a27000c02fda32167e6e70067",
+      "bytes": 674,
+      "source": "https://calibration.fpvindexer.fidl.tech/quarters/31/parameters"
+    },
+    "cal-q31-postings.json": {
+      "sha256": "9a02efb82e2d6ddadd66484fea0c70089ddcc61801505fe185fc8f26a7b1437f",
+      "bytes": 75,
+      "source": "https://calibration.fpvindexer.fidl.tech/quarters/31/postings"
+    },
+    "cal-q31-volume.json": {
+      "sha256": "9552c58791f3984eeee63602b2b0aa37e7491c4152cac4ecef0a22d5c747dac2",
+      "bytes": 313,
+      "source": "https://calibration.fpvindexer.fidl.tech/volume/31"
+    },
+    "cal-q31-page1.json": {
+      "sha256": "ccec9bf8582153b0f813df39f5c522542257875df899f58dfc9ae3ee864462fb",
+      "bytes": 2291,
+      "source": "https://calibration.fpvindexer.fidl.tech/payments?limit=100&page=1&fromEpoch=4195534&toEpoch=4198413&countsTowardsVolume=true"
+    },
+    "cal-q37-parameters.json": {
+      "sha256": "7754fcc58d1d7d2477c8af6e29132267871c6cdc5f02a5348ad01e171ce0c66d",
+      "bytes": 722,
+      "source": "https://calibration.fpvindexer.fidl.tech/quarters/37/parameters"
+    },
+    "cal-q37-postings.json": {
+      "sha256": "5722ba405b1f2d498c732e8bb24b2984092bc8caa82f0642237931fc265687ea",
+      "bytes": 75,
+      "source": "https://calibration.fpvindexer.fidl.tech/quarters/37/postings"
+    },
+    "cal-q37-volume.json": {
+      "sha256": "0804cdb1950edeaeafe3c37d503794e2660abbf4155477739fc64e5723c7131e",
+      "bytes": 321,
+      "source": "https://calibration.fpvindexer.fidl.tech/volume/37"
+    },
+    "cal-q37-page1.json": {
+      "sha256": "5cbada159f8fa066482f206fea0371daff14d4f6a88b728e36d410c0436b0a5f",
+      "bytes": 5598,
+      "source": "https://calibration.fpvindexer.fidl.tech/payments?limit=100&page=1&fromEpoch=4212814&toEpoch=4215693&countsTowardsVolume=true"
+    },
+    "cal-q40-parameters.json": {
+      "sha256": "7754fcc58d1d7d2477c8af6e29132267871c6cdc5f02a5348ad01e171ce0c66d",
+      "bytes": 722,
+      "source": "https://calibration.fpvindexer.fidl.tech/quarters/40/parameters"
+    },
+    "cal-q40-postings.json": {
+      "sha256": "155b1b2e60650ad01a4f38b113a2b6550c90305c8f29f93257b68ebf6d658520",
+      "bytes": 75,
+      "source": "https://calibration.fpvindexer.fidl.tech/quarters/40/postings"
+    },
+    "cal-q40-volume.json": {
+      "sha256": "dfe206e3819274dc716bdea1cd66b7a5a8b1d25acd390df50b0a333accda3844",
+      "bytes": 855,
+      "source": "https://calibration.fpvindexer.fidl.tech/volume/40"
+    },
+    "cal-q40-page1.json": {
+      "sha256": "09b2f2263e81e03358a34572c7c5ece25b405f2696bd11de29cdd4dfb703554f",
+      "bytes": 1623,
+      "source": "https://calibration.fpvindexer.fidl.tech/payments?limit=100&page=1&fromEpoch=4221454&toEpoch=4224333&countsTowardsVolume=true"
+    },
+    "cal-rpc.json": {
+      "sha256": "d09b9eecffdf0343dc1986dc605ba26fb457db5130f2ee9bdd6219fce2a42af4",
+      "bytes": 69010,
+      "source": {
+        "node": "https://calibration.filfox.info/rpc/v1",
+        "eth_getLogs": "Inclusive windows in the file. SRA all topics. Filecoin Pay topics [topics, railFilter].",
+        "eth_call": "bindingOf(payer,operator) at 4195534 and 4224333. ERC20 decimals() at 4224333.",
+        "eth_getBlockByNumber": [
+          "0x40754d",
+          false
+        ],
+        "other": "eth_chainId, eth_getTransactionReceipt for Calibration payments and auction, eth_getTransactionByHash for Calibration auction. Header and auction transaction projections."
+      }
+    }
+  }
+}

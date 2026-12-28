@@ -1,0 +1,151 @@
+[
+  {
+    "back_covered_events": 4,
+    "back_covered_stable_atto_usd": 6933991302000000000000,
+    "by_orchestrator_atto_usd": {
+      "0x97a90f5696be5e3c8d3752c92adac287c2b4484e": 103496282784000000000000
+    },
+    "chain": 314,
+    "completed": false,
+    "earliest_binding_epoch": 6762054,
+    "events": 598,
+    "fil_atto_usd": 0,
+    "hypothetical_stable_only_split": {
+      "0x97a90f5696be5e3c8d3752c92adac287c2b4484e": 933002508732884077,
+      "0xff00000000000000000000000000000000000063": 66997491267115923
+    },
+    "kinds": {
+      "one_time": 5,
+      "rail": 593
+    },
+    "measured_atto_usd": 103496282784000000000000,
+    "pairs": 3,
+    "payers": 2,
+    "posted_atto_usd": 0,
+    "quarter": 1,
+    "rails": [
+      2570,
+      3546,
+      3559,
+      3572,
+      3580
+    ],
+    "settlement_quarters": [
+      1
+    ],
+    "stable_atto_usd": 103496282784000000000000,
+    "stable_fee_atto_usd": 517481679000000000000,
+    "state": "not_bound",
+    "top_stable_payer_atto_usd": 102985253949000000000000,
+    "uncounted": [],
+    "wire_map": null,
+    "zero_gross": 68
+  },
+  {
+    "back_covered_events": 0,
+    "back_covered_stable_atto_usd": 0,
+    "by_orchestrator_atto_usd": {
+      "0x22b1a2668fbfcb38aad33e2d1e0b157216a22421": 10000000000000000000
+    },
+    "chain": 314159,
+    "completed": true,
+    "earliest_binding_epoch": 4199134,
+    "events": 2,
+    "fil_atto_usd": 0,
+    "hypothetical_stable_only_split": {
+      "0x22b1a2668fbfcb38aad33e2d1e0b157216a22421": 1000000000000000000
+    },
+    "kinds": {
+      "one_time": 2
+    },
+    "measured_atto_usd": 10000000000000000000,
+    "pairs": 1,
+    "payers": 1,
+    "posted_atto_usd": 0,
+    "quarter": 31,
+    "rails": [
+      52697
+    ],
+    "settlement_quarters": [
+      31
+    ],
+    "stable_atto_usd": 10000000000000000000,
+    "stable_fee_atto_usd": 50000000000000000,
+    "state": "zero_posted_carry_forward",
+    "top_stable_payer_atto_usd": 10000000000000000000,
+    "uncounted": [],
+    "wire_map": null,
+    "zero_gross": 0
+  },
+  {
+    "back_covered_events": 0,
+    "back_covered_stable_atto_usd": 0,
+    "by_orchestrator_atto_usd": {
+      "0x22b1a2668fbfcb38aad33e2d1e0b157216a22421": 2018000000000000000000
+    },
+    "chain": 314159,
+    "completed": true,
+    "earliest_binding_epoch": 4216414,
+    "events": 5,
+    "fil_atto_usd": 0,
+    "hypothetical_stable_only_split": {
+      "0x22b1a2668fbfcb38aad33e2d1e0b157216a22421": 1000000000000000000
+    },
+    "kinds": {
+      "one_time": 5
+    },
+    "measured_atto_usd": 2018000000000000000000,
+    "pairs": 1,
+    "payers": 1,
+    "posted_atto_usd": 0,
+    "quarter": 37,
+    "rails": [
+      52697,
+      54769
+    ],
+    "settlement_quarters": [
+      37
+    ],
+    "stable_atto_usd": 2018000000000000000000,
+    "stable_fee_atto_usd": 10090000000000000000,
+    "state": "zero_posted_carry_forward",
+    "top_stable_payer_atto_usd": 2018000000000000000000,
+    "uncounted": [],
+    "wire_map": null,
+    "zero_gross": 0
+  },
+  {
+    "back_covered_events": 0,
+    "back_covered_stable_atto_usd": 0,
+    "by_orchestrator_atto_usd": {
+      "0x22b1a2668fbfcb38aad33e2d1e0b157216a22421": 822985172659479805
+    },
+    "chain": 314159,
+    "completed": true,
+    "earliest_binding_epoch": 4225054,
+    "events": 1,
+    "fil_atto_usd": 822985172659479805,
+    "hypothetical_stable_only_split": null,
+    "kinds": {
+      "one_time": 1
+    },
+    "measured_atto_usd": 822985172659479805,
+    "pairs": 1,
+    "payers": 1,
+    "posted_atto_usd": 0,
+    "quarter": 40,
+    "rails": [
+      54884
+    ],
+    "settlement_quarters": [
+      37
+    ],
+    "stable_atto_usd": 0,
+    "stable_fee_atto_usd": 0,
+    "state": "zero_posted_carry_forward",
+    "top_stable_payer_atto_usd": 0,
+    "uncounted": [],
+    "wire_map": null,
+    "zero_gross": 0
+  }
+]

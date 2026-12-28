@@ -1,0 +1,23 @@
+{
+ "minLotAttoUsd": "500000000000000000",
+ "minLotUsd": 0.5,
+ "minLotFloorAttoUsd": "500000000000000000",
+ "minLotFloorUsd": 0.5,
+ "minLotAlphaNumerator": "1",
+ "minLotAlphaDenominator": "400",
+ "minLotAlpha": 0.0025,
+ "priceBandBps": "2500",
+ "priceBand": 0.25,
+ "registrationCutoff": "120",
+ "admittedStablecoins": [
+  "0x7d43aabc515c356145049227cee54b608342c0ad",
+  "0xb3042734b608a1b16e9e86b374a3f3e389b4cdf0"
+ ],
+ "admittedFilecoinPayContractAddresses": [
+  "0x09a0fdc2723fad1a7b8e3e00ee5df73841df55a0"
+ ],
+ "previousQuarterAuctionClaimsCount": 0,
+ "previousQuarterPricePeriodsCount": 0,
+ "previousQuarterBoundVolumeAttoUsd": "0",
+ "previousQuarterBoundVolumeUsd": 0
+}

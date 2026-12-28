@@ -1,0 +1,71 @@
+{
+ "data": [
+  {
+   "filecoinPayContract": "0x09a0fdc2723fad1a7b8e3e00ee5df73841df55a0",
+   "epoch": "4196690",
+   "logIndex": 52,
+   "transactionHash": "0xd54e16aa81707fe57eb5930f353439a1bed0fd416ae057c154cb0db0319b4a95",
+   "railId": "52697",
+   "payer": "0x34cf1e22b8ae0b5ea0afdd4d0a7f120a235b67ce",
+   "payee": "0x5164c73a1a2db52bebf62f0b126b52eaec69f657",
+   "operator": "0x5164c73a1a2db52bebf62f0b126b52eaec69f657",
+   "tokenAddress": "0xb3042734b608a1b16e9e86b374a3f3e389b4cdf0",
+   "tokenDecimals": 18,
+   "tokenSymbol": "USDFC",
+   "totalAmountBaseUnits": "5000000000000000000",
+   "totalAmount": 5,
+   "netPayeeAmountBaseUnits": "4975000000000000000",
+   "netPayeeAmount": 4.975,
+   "networkFeeBaseUnits": "25000000000000000",
+   "networkFee": 0.025,
+   "operatorComissionBaseUnits": "0",
+   "operatorComission": 0,
+   "serviceOrchestrator": "0x22b1a2668fbfcb38aad33e2d1e0b157216a22421",
+   "filecoinPayContractWhitelisted": true,
+   "tokenWhitelisted": true,
+   "quarter": {
+    "q": 31,
+    "startEpoch": "4195534",
+    "endEpoch": "4198413",
+    "completed": true
+   },
+   "pricingPeriod": null
+  },
+  {
+   "filecoinPayContract": "0x09a0fdc2723fad1a7b8e3e00ee5df73841df55a0",
+   "epoch": "4196682",
+   "logIndex": 3,
+   "transactionHash": "0xe87d0c251f5d80096ae49775a71469e3f912f2116ca470c4795ce0c54edae06b",
+   "railId": "52697",
+   "payer": "0x34cf1e22b8ae0b5ea0afdd4d0a7f120a235b67ce",
+   "payee": "0x5164c73a1a2db52bebf62f0b126b52eaec69f657",
+   "operator": "0x5164c73a1a2db52bebf62f0b126b52eaec69f657",
+   "tokenAddress": "0xb3042734b608a1b16e9e86b374a3f3e389b4cdf0",
+   "tokenDecimals": 18,
+   "tokenSymbol": "USDFC",
+   "totalAmountBaseUnits": "5000000000000000000",
+   "totalAmount": 5,
+   "netPayeeAmountBaseUnits": "4975000000000000000",
+   "netPayeeAmount": 4.975,
+   "networkFeeBaseUnits": "25000000000000000",
+   "networkFee": 0.025,
+   "operatorComissionBaseUnits": "0",
+   "operatorComission": 0,
+   "serviceOrchestrator": "0x22b1a2668fbfcb38aad33e2d1e0b157216a22421",
+   "filecoinPayContractWhitelisted": true,
+   "tokenWhitelisted": true,
+   "quarter": {
+    "q": 31,
+    "startEpoch": "4195534",
+    "endEpoch": "4198413",
+    "completed": true
+   },
+   "pricingPeriod": null
+  }
+ ],
+ "pagination": {
+  "page": 1,
+  "pagesCount": "1",
+  "totalCount": "2"
+ }
+}
