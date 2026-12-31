@@ -4,6 +4,18 @@
 
 This offline research prototype addresses [Filecoin R&D RFP 4](https://www.filpgf.io/rnd/#rfp-4). The [mechanism note](DESIGN.md) separates the current protocol, proposed rules and remaining work.
 
+**Decision for now.** Keep the current split and compare alternatives in shadow mode. The [mainnet journal](results/journal.csv) covers one orchestrator, two payer addresses and part of Q1. Its 598 entries and eight Calibration entries are separate from the 1,134 synthetic comparisons. The [observed report](results/observed.json) contains no payout instruction.
+
+## Why another Q1 sample has 514 entries
+
+[Backed Streams](https://github.com/KamyarTaher/backed-streams/blob/4375de8d5aea09a6eabea7b458f07d22307a8c0e/sim/calibration/q1_counted.csv) uses an earlier cut for stream-level modelling. Through its last observed epoch (6,667,046), all 514 rows match this journal on epoch, log index, gross amount and fee, counting duplicate tuples separately. The 84 later rows add 154.496265 axlUSDC to 103,341.786519, giving 103,496.282784. The earlier file substitutes local transaction numbers, so this check cannot establish transaction identity or completeness.
+
+With both repositories checked out side by side, run this optional check from Quarter Ledger. It reads only the two saved CSV files.
+
+```sh
+python3 -B compare_capture.py ../backed-streams/sim/calibration/q1_counted.csv
+```
+
 ## Reproduce locally
 
 Copy this directory by itself. From its root, use CPython 3.9 or later. The two commands use only the standard library. Neither needs credentials, RPC access or a database.
@@ -92,3 +104,7 @@ Transfer(address,address,uint256)
 ```
 
 The observations establish arithmetic agreement for the frozen inputs. The prototype neither creates a transaction nor implements a production contract.
+
+## Reuse
+
+The repository includes an [MIT license](LICENSE). The planned specification and reports will carry CC BY 4.0. For captured third-party material, use the [source manifest](fixtures/manifest.json) and check each source’s terms.
